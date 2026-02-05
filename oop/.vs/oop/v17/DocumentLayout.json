@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\DEPI\\DotNet\\C#\\OOP\\Day3\\oop\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0F9E9EA9-2EE8-464C-8F0D-804AE87466E7}|D3\\D3.csproj|d:\\depi\\dotnet\\c#\\oop\\day3\\oop\\d3\\squares.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F9E9EA9-2EE8-464C-8F0D-804AE87466E7}|D3\\D3.csproj|solutionrelative:d3\\squares.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F9E9EA9-2EE8-464C-8F0D-804AE87466E7}|D3\\D3.csproj|d:\\depi\\dotnet\\c#\\oop\\day3\\oop\\d3\\shapes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F9E9EA9-2EE8-464C-8F0D-804AE87466E7}|D3\\D3.csproj|solutionrelative:d3\\shapes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F9E9EA9-2EE8-464C-8F0D-804AE87466E7}|D3\\D3.csproj|d:\\depi\\dotnet\\c#\\oop\\day3\\oop\\d3\\rectangels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F9E9EA9-2EE8-464C-8F0D-804AE87466E7}|D3\\D3.csproj|solutionrelative:d3\\rectangels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F9E9EA9-2EE8-464C-8F0D-804AE87466E7}|D3\\D3.csproj|d:\\depi\\dotnet\\c#\\oop\\day3\\oop\\d3\\circles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F9E9EA9-2EE8-464C-8F0D-804AE87466E7}|D3\\D3.csproj|solutionrelative:d3\\circles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F9E9EA9-2EE8-464C-8F0D-804AE87466E7}|D3\\D3.csproj|d:\\depi\\dotnet\\c#\\oop\\day3\\oop\\d3\\pictures.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F9E9EA9-2EE8-464C-8F0D-804AE87466E7}|D3\\D3.csproj|solutionrelative:d3\\pictures.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F9E9EA9-2EE8-464C-8F0D-804AE87466E7}|D3\\D3.csproj|d:\\depi\\dotnet\\c#\\oop\\day3\\oop\\d3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F9E9EA9-2EE8-464C-8F0D-804AE87466E7}|D3\\D3.csproj|solutionrelative:d3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Pictures.cs",
+              "DocumentMoniker": "D:\\DEPI\\DotNet\\C#\\OOP\\Day3\\oop\\D3\\Pictures.cs",
+              "RelativeDocumentMoniker": "D3\\Pictures.cs",
+              "ToolTip": "D:\\DEPI\\DotNet\\C#\\OOP\\Day3\\oop\\D3\\Pictures.cs",
+              "RelativeToolTip": "D3\\Pictures.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T20:50:40.654Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Squares.cs",
+              "DocumentMoniker": "D:\\DEPI\\DotNet\\C#\\OOP\\Day3\\oop\\D3\\Squares.cs",
+              "RelativeDocumentMoniker": "D3\\Squares.cs",
+              "ToolTip": "D:\\DEPI\\DotNet\\C#\\OOP\\Day3\\oop\\D3\\Squares.cs",
+              "RelativeToolTip": "D3\\Squares.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T19:37:03.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Circles.cs",
+              "DocumentMoniker": "D:\\DEPI\\DotNet\\C#\\OOP\\Day3\\oop\\D3\\Circles.cs",
+              "RelativeDocumentMoniker": "D3\\Circles.cs",
+              "ToolTip": "D:\\DEPI\\DotNet\\C#\\OOP\\Day3\\oop\\D3\\Circles.cs",
+              "RelativeToolTip": "D3\\Circles.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T19:36:27.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Rectangels.cs",
+              "DocumentMoniker": "D:\\DEPI\\DotNet\\C#\\OOP\\Day3\\oop\\D3\\Rectangels.cs",
+              "RelativeDocumentMoniker": "D3\\Rectangels.cs",
+              "ToolTip": "D:\\DEPI\\DotNet\\C#\\OOP\\Day3\\oop\\D3\\Rectangels.cs",
+              "RelativeToolTip": "D3\\Rectangels.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAmwBoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T19:35:52.827Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Shapes.cs",
+              "DocumentMoniker": "D:\\DEPI\\DotNet\\C#\\OOP\\Day3\\oop\\D3\\Shapes.cs",
+              "RelativeDocumentMoniker": "D3\\Shapes.cs",
+              "ToolTip": "D:\\DEPI\\DotNet\\C#\\OOP\\Day3\\oop\\D3\\Shapes.cs",
+              "RelativeToolTip": "D3\\Shapes.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T19:35:28.8Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\DEPI\\DotNet\\C#\\OOP\\Day3\\oop\\D3\\Program.cs",
+              "RelativeDocumentMoniker": "D3\\Program.cs",
+              "ToolTip": "D:\\DEPI\\DotNet\\C#\\OOP\\Day3\\oop\\D3\\Program.cs",
+              "RelativeToolTip": "D3\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T19:31:23.66Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
